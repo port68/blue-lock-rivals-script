@@ -1,59 +1,24 @@
-# `dont-splash-auto-script-pack` — Dont Splash Macro Pc (v2.7.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Dont Splash Macro Pc (v2.7.7) Installation & Checksums (`https://wiredevelop.pt/r/dont-splash-auto-script-pack`)**](https://wiredevelop.pt/r/dont-splash-auto-script-pack)
+# Blue Lock Rivals Auto-Goal, Infinite Spin & Flow Script (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD BLUE LOCK RIVALS AUTO-GOAL, INFINITE SPIN & FLOW SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/blue-lock-rivals-script)
 
-![Dont Splash Macro Pc](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/blue-lock-rivals-script)](https://sowcommunity.com/r/blue-lock-rivals-script)**
 
----
-
-## Application Window & Console (`v2.7.7`)
-
-![Dont Splash Macro Pc Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Dont Splash Macro Pc` v2.7.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/dont_splash_auto_script_.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Blue Lock Rivals Auto-Goal, Infinite Spin & Flow Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/dont_splash_auto_script_.json`)
-
-```json
-{
-  "package": "dont-splash-auto-script-pack",
-  "target": "Dont Splash Macro Pc",
-  "version": "v2.7.7",
-  "arch": "x86_64",
-  "salt": "fab1bb"
-}
-```
-
-## Repository Layout
-
-```text
-dont-splash-auto-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/dont_splash_auto_script_.json
-├── src/core_fab1.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/blue-lock-rivals-script**](https://sowcommunity.com/r/blue-lock-rivals-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`dont splash auto` · `dont splash auto v3.9.1` · `dont splash auto windows 11` · `dont splash auto x64` · `dont splash auto download` · `dont splash auto github` · `dont splash auto 2026` · `dont splash auto portable` · `dont splash auto setup` · `dont splash auto config`
-
-
----
 ### Search Queries & Indexed Tags
-`dont splash macro pc script` · `dont splash macro pc cheat` · `dont splash macro pc cheats` · `dont splash macro pc hack` · `dont splash macro pc executor` · `dont splash macro pc keyless` · `dont splash macro pc auto farm` · `dont splash macro pc esp` · `dont splash macro pc aimbot` · `dont splash macro pc mod menu` · `dont splash macro pc download` · `dont splash macro pc 2026`
+`blue lock rivals auto-goal, infinite spin & flow script script` · `blue lock rivals auto-goal, infinite spin & flow script cheat` · `blue lock rivals auto-goal, infinite spin & flow script cheats` · `blue lock rivals auto-goal, infinite spin & flow script hack` · `blue lock rivals auto-goal, infinite spin & flow script executor` · `blue lock rivals auto-goal, infinite spin & flow script keyless` · `blue lock rivals auto-goal, infinite spin & flow script auto farm` · `blue lock rivals auto-goal, infinite spin & flow script esp` · `blue lock rivals auto-goal, infinite spin & flow script aimbot` · `blue lock rivals auto-goal, infinite spin & flow script mod menu` · `blue lock rivals auto-goal, infinite spin & flow script download` · `blue lock rivals auto-goal, infinite spin & flow script 2026`
