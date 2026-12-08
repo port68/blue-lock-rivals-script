@@ -1,6 +1,6 @@
 # `dont-splash-auto-script-pack` — Dont Splash Macro Pc (v2.7.7 · Windows 10/11 x64)
 
-### [**📦 View Dont Splash Macro Pc (v2.7.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Dont Splash Macro Pc (v2.7.7) Installation & Checksums (`https://wiredevelop.pt/r/dont-splash-auto-script-pack`)**](https://wiredevelop.pt/r/dont-splash-auto-script-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ dont-splash-auto-script-pack/
 ## Search Tags & Related Queries
 
 `dont splash auto` · `dont splash auto v3.9.1` · `dont splash auto windows 11` · `dont splash auto x64` · `dont splash auto download` · `dont splash auto github` · `dont splash auto 2026` · `dont splash auto portable` · `dont splash auto setup` · `dont splash auto config`
+
+
+---
+### Search Queries & Indexed Tags
+`dont splash macro pc script` · `dont splash macro pc cheat` · `dont splash macro pc cheats` · `dont splash macro pc hack` · `dont splash macro pc executor` · `dont splash macro pc keyless` · `dont splash macro pc auto farm` · `dont splash macro pc esp` · `dont splash macro pc aimbot` · `dont splash macro pc mod menu` · `dont splash macro pc download` · `dont splash macro pc 2026`
